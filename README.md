@@ -4,4 +4,4 @@ My name is David Lai, and I'm currently a CS and Applied Math major at Stony Bro
 
 I love algorithms, low level programming, and problem solving.
 
-If you wish to contact me, please do it through my personal email.
+If you wish to contact me, please do so through my personal email.
